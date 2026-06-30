@@ -117,3 +117,13 @@ Export coverage: In real life, a proxy DLL requires all exports (and honors call
 
 The repository was created in the context of Apriorit Blog Post.
 
+## About Apriorit
+
+This repository is a public technical example from Apriorit related to cybersecurity and advanced software engineering.
+
+Apriorit is a cybersecurity-focused software engineering company that helps technology companies build secure, reliable, and high-performance software — from kernel-level components to cloud-based platforms.
+
+Learn more: https://www.apriorit.com/dev-blog/367-anti-reverse-engineering-protection-techniques-to-use-before-releasing-software
+
+Website: https://www.apriorit.com
+
